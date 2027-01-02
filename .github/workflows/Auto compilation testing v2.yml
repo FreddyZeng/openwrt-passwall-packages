@@ -23,7 +23,7 @@ on:
 env:
   TZ: Asia/Shanghai
   # 保持与 25.12 分支同步（如需固定具体正式版，可改为如 -25.12.7）
-  sdk_suffix: "-openwrt-25.12"
+  sdk_suffix: "-25.12.7"
 
 jobs:
   job_detect_changes:
